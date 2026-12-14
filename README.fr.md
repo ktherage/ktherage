@@ -85,7 +85,7 @@ Les logs disaient que le cache fonctionnait. Le filesystem pouvait en témoigner
 
 | Projet | Dernier Push |
 |--------|-------------|
-| [ktherage](https://github.com/ktherage/ktherage) | 30 Nov 2026 |
+| [ktherage](https://github.com/ktherage/ktherage) | 7 Dec 2026 |
 | [ansible-advanced-lab](https://github.com/ktherage/ansible-advanced-lab) | 20 Nov 2026 |
 | [ktherage.github.io](https://github.com/ktherage/ktherage.github.io) | 21 Oct 2026 |
 | [rust-by-the-book](https://github.com/ktherage/rust-by-the-book) | 15 Oct 2026 |
